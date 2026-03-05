@@ -1,0 +1,79 @@
+.matchItem {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+.actionButtons {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: -1rem;
+    margin-bottom: 1rem;
+}
+
+.viewPhotoBtn {
+    flex: 1;
+    padding: 14px;
+    background: #F3F4F6;
+    color: #374151;
+    border-radius: 12px;
+    border: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.viewPhotoBtn:hover {
+    background: #E5E7EB;
+    transform: translateY(-1px);
+}
+
+.messageBtn {
+    flex: 1;
+    padding: 14px;
+    background: var(--primary-emerald);
+    color: white;
+    border-radius: 12px;
+    border: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 2px 8px rgba(27, 77, 62, 0.15);
+}
+
+.messageBtn:hover {
+    background: #143A2F;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(27, 77, 62, 0.25);
+}
+
+.viewJourneyBtn {
+    flex: 1;
+    padding: 14px;
+    background: #EFF6FF;
+    color: #1E40AF;
+    border-radius: 12px;
+    border: 1px solid #DBEAFE;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.viewJourneyBtn:hover {
+    background: #DBEAFE;
+    transform: translateY(-1px);
+}
+
+.emptyState {
+    text-align: center;
+    padding: 3rem 2rem;
+    color: #6B7280;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.emptyState p {
+    margin: 0;
+}

@@ -1,0 +1,212 @@
+.container {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    min-height: 100vh;
+    background: #F9FAFB;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #111827;
+}
+
+.backBtn {
+    width: 40px;
+    height: 40px;
+    background: white;
+    border: 1px solid #F3F4F6;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #374151;
+    cursor: pointer;
+}
+
+.profileCard {
+    background: white;
+    border-radius: 24px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border: 1px solid #F3F4F6;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.avatarSection {
+    position: relative;
+    margin-bottom: 1rem;
+}
+
+.avatar {
+    width: 96px;
+    height: 96px;
+    border-radius: 32px;
+    object-fit: cover;
+    border: 4px solid #EFF6FF;
+}
+
+.editBadge {
+    position: absolute;
+    bottom: -4px;
+    right: -4px;
+    width: 32px;
+    height: 32px;
+    background: #3B82F6;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid white;
+}
+
+.infoSection h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #111827;
+    margin-bottom: 0.25rem;
+}
+
+.infoSection p {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #6B7280;
+    margin-bottom: 1.5rem;
+}
+
+.editProfileBtn {
+    width: 100%;
+}
+
+.settingsList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.settingItem {
+    background: white;
+    border-radius: 16px;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #F3F4F6;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.settingItem:hover {
+    border-color: #E5E7EB;
+    background: #FAFAFA;
+}
+
+.settingLabel {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.settingLabel h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #111827;
+}
+
+.settingLabel p {
+    font-size: 0.8125rem;
+    color: #6B7280;
+}
+
+.icon {
+    color: #3B82F6;
+}
+
+.iconContainer {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.blueIcon {
+    background: #EFF6FF;
+    color: #3B82F6;
+}
+
+.redIcon {
+    background: #FEF2F2;
+    color: #EF4444;
+}
+
+.chevron {
+    color: #D1D5DB;
+}
+
+.signOut {
+    margin-top: 1rem;
+}
+
+.signOut h3 {
+    color: #EF4444;
+}
+
+/* Switch Styles */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #E2E8F0;
+    transition: .4s;
+    border-radius: 24px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked+.slider {
+    background-color: #3B82F6;
+}
+
+input:checked+.slider:before {
+    transform: translateX(20px);
+}

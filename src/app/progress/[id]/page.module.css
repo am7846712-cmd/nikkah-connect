@@ -1,0 +1,109 @@
+.container {
+    min-height: 100vh;
+    background: #F9FAFB;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 2rem;
+}
+
+.header {
+    padding: 1rem 1.25rem;
+    background: transparent;
+}
+
+.backBtn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #000;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-size: 1.05rem;
+    font-weight: 500;
+    transition: opacity 0.2s;
+}
+
+.backBtn:hover {
+    opacity: 0.7;
+}
+
+.content {
+    padding: 0 1.5rem;
+}
+
+.title {
+    font-size: 2.125rem;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 0.25rem;
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+}
+
+.location {
+    color: #6B7280;
+    font-size: 1.05rem;
+    margin-bottom: 2rem;
+    font-weight: 400;
+}
+
+.timelineList {
+    background: #FFFFFF;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.stepItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.125rem 1.25rem;
+    border-bottom: 0.5px solid #E5E7EB;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.stepItem:last-child {
+    border-bottom: none;
+}
+
+.stepItem:hover {
+    background: #F9FAFB;
+}
+
+.stepItem:active {
+    background: #F3F4F6;
+}
+
+.stepLabel {
+    font-size: 1.0625rem;
+    color: #000;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+}
+
+.stepRight {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+}
+
+.statusText {
+    color: #6B7280;
+    font-size: 1.0625rem;
+    font-weight: 400;
+}
+
+.statusFinished {
+    color: #6B7280;
+    font-size: 1.0625rem;
+    font-weight: 400;
+}
+
+.chevron {
+    color: #C7C7CC;
+    flex-shrink: 0;
+}

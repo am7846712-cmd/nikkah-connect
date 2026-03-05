@@ -1,0 +1,11 @@
+.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primary-emerald);
+    color: white;
+    border-radius: 50%;
+    padding: 2px;
+    flex-shrink: 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,169 @@
+.container {
+    display: flex;
+    height: calc(100vh - 80px);
+    background: #F9FAFB;
+    position: relative;
+    overflow: hidden;
+}
+
+.pane {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.left {
+    width: 100%;
+    border-right: 1px solid #E5E7EB;
+    display: flex;
+}
+
+.right {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background: white;
+    z-index: 10;
+    display: flex;
+}
+
+.hiddenMobile {
+    display: none !important;
+}
+
+.header {
+    padding: 1.5rem 1.5rem 0.5rem 1.5rem;
+    background: transparent;
+}
+
+.headerTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.headerTop h1 {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: #111827;
+}
+
+.settingsBtn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #F3F4F6;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #4B5563;
+    cursor: pointer;
+}
+
+.mainTabs {
+    display: flex;
+    background: #F3F4F6;
+    border-radius: 16px;
+    padding: 4px;
+    margin-bottom: 1.5rem;
+}
+
+.mainTab {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 0.75rem;
+    border-radius: 12px;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #6B7280;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.activeMainTab {
+    background: white;
+    color: #2563EB;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.wardPills {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.wardPill {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0.5rem 1rem 0.5rem 0.5rem;
+    background: white;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #4B5563;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.wardPill img {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.activePill {
+    background: #EFF6FF;
+    border-color: #BFDBFE;
+    color: #2563EB;
+}
+
+.monitoringLabel {
+    padding: 1rem 1.5rem;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    color: #9CA3AF;
+    text-transform: uppercase;
+}
+
+.empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    color: #9CA3AF;
+    background: white;
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+    .left {
+        width: 380px;
+        position: relative;
+        display: flex !important;
+        flex-shrink: 0;
+    }
+
+    .right {
+        position: relative;
+        flex: 1;
+        z-index: 1;
+        display: flex !important;
+    }
+
+    .hiddenMobile {
+        display: flex !important;
+    }
+}

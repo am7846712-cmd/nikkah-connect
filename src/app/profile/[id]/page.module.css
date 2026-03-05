@@ -1,0 +1,408 @@
+/* ── Page shell ─────────────────────────────────────── */
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background: linear-gradient(135deg, #F8FAFC 0%, #EFF6FF 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Ambient background orbs */
+.bgOrb1 {
+    position: absolute;
+    top: -100px;
+    right: -100px;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(147, 197, 253, 0.4) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.bgOrb2 {
+    position: absolute;
+    bottom: -50px;
+    left: -100px;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(167, 139, 250, 0.3) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* ── Header ─────────────────────────────────────── */
+.header {
+    padding: 1rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 10;
+    position: relative;
+}
+
+.backBtn {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 12px;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #4B5563;
+    transition: background 0.2s;
+}
+
+.backBtn:hover {
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.headerTitleWrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.header h1 {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #111827;
+    letter-spacing: 0.01em;
+}
+
+/* ── Scroll area ─────────────────────────────────── */
+.scrollContent {
+    flex: 1;
+    overflow-y: auto;
+    padding: 0.75rem 1rem 130px;
+    z-index: 5;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.scrollContent::-webkit-scrollbar {
+    width: 0;
+}
+
+/* ── Loading state ─────────────────────────────── */
+.loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #9CA3AF;
+    background: #F9FAFB;
+}
+
+/* ── Hero card ──────────────────────────────────── */
+.heroCard {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    border-radius: 24px;
+    padding: 1.5rem 1.25rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    position: relative;
+}
+
+.avatarRing {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #4F46E5, #3B82F6);
+    padding: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.avatarCircle {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: #EFF6FF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.avatarInitial {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #4F46E5;
+}
+
+.heroInfo {
+    text-align: center;
+}
+
+.heroName {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #111827;
+    margin-bottom: 0.4rem;
+}
+
+.heroBadges {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.heroBadge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: white;
+    border: 1px solid #E5E7EB;
+    color: #4B5563;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.matchBadge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: linear-gradient(135deg, rgba(79, 70, 229, 0.1), rgba(59, 130, 246, 0.1));
+    border: 1px solid rgba(79, 70, 229, 0.2);
+    color: #4F46E5;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 800;
+    backdrop-filter: blur(10px);
+}
+
+/* ── Bio card ─────────────────────────────────── */
+.bioCard {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    border-radius: 20px;
+    padding: 1.2rem;
+}
+
+.bioText {
+    color: #4B5563;
+    font-size: 0.95rem;
+    line-height: 1.65;
+    font-style: italic;
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+
+.tagsRow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+.tag {
+    background: #EFF6FF;
+    border: 1px solid #BFDBFE;
+    color: #1E40AF;
+    padding: 4px 10px;
+    border-radius: 14px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+/* ── Info cards ─────────────────────────────────── */
+.infoCard {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    border-radius: 20px;
+    padding: 1.25rem;
+    overflow: hidden;
+}
+
+.cardTitleRow {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.cardIcon {
+    color: #4F46E5;
+    display: flex;
+    align-items: center;
+}
+
+.cardTitle {
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: #9CA3AF;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.cardBody {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+}
+
+.infoRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 1px solid #F3F4F6;
+    padding-bottom: 0.5rem;
+}
+
+.infoRow:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.label {
+    font-size: 0.875rem;
+    color: #6B7280;
+    font-weight: 600;
+}
+
+.value {
+    font-size: 0.875rem;
+    color: #111827;
+    font-weight: 700;
+    text-align: right;
+    max-width: 60%;
+}
+
+.descText {
+    font-size: 0.95rem;
+    color: #374151;
+    line-height: 1.6;
+    font-weight: 500;
+}
+
+/* ── Contact box ──────────────────────────────── */
+.contactBox {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.contactRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contactLabel {
+    font-size: 0.875rem;
+    color: #6B7280;
+    font-weight: 600;
+}
+
+.contactValue {
+    font-size: 0.875rem;
+    color: #4F46E5;
+    font-weight: 800;
+}
+
+/* ── AI Insight card ───────────────────────────── */
+.aiInsightCard {
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(212, 175, 55, 0.03));
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 20px;
+    padding: 1.25rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+}
+
+.aiInsightHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.aiLabel {
+    font-size: 0.72rem;
+    font-weight: 800;
+    color: #B45309;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.aiScore {
+    font-size: 1.25rem;
+    font-weight: 900;
+    color: #B45309;
+}
+
+.aiKeywords {
+    font-size: 0.875rem;
+    color: #92400E;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+/* ── Footer ──────────────────────────────────── */
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 1rem 1.25rem;
+    padding-bottom: calc(1rem + env(safe-area-inset-bottom));
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(16px);
+    border-top: 1px solid #E5E7EB;
+    display: flex;
+    gap: 0.75rem;
+    z-index: 100;
+}
+
+.requestBtn {
+    flex: 1;
+    background: #4F46E5 !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 14px !important;
+    height: 52px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 6px rgba(79, 70, 229, 0.2);
+}
+
+.requestBtn:hover {
+    background: #4338CA !important;
+}
+
+.secondaryBtn {
+    flex: 1;
+    background: white !important;
+    color: #4B5563 !important;
+    border: 1px solid #E5E7EB !important;
+    border-radius: 14px !important;
+    height: 52px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}

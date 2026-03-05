@@ -1,0 +1,147 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text-charcoal);
+}
+
+.inputWrapper {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.countrySelector {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.countryButton {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    background: var(--bg-white);
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+    min-width: 120px;
+}
+
+.countryButton:hover {
+    border-color: var(--primary-emerald);
+}
+
+.flag {
+    font-size: 1.25rem;
+}
+
+.dialCode {
+    font-weight: 600;
+    color: var(--text-charcoal);
+}
+
+.chevron {
+    color: var(--text-gray);
+    margin-left: auto;
+}
+
+.dropdown {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    left: 0;
+    background: white;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    width: 320px;
+    max-height: 400px;
+    z-index: 100;
+    overflow: hidden;
+}
+
+.searchInput {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: none;
+    border-bottom: 1px solid #E5E7EB;
+    outline: none;
+    font-size: 0.9375rem;
+}
+
+.searchInput:focus {
+    border-bottom-color: var(--primary-emerald);
+}
+
+.countryList {
+    max-height: 340px;
+    overflow-y: auto;
+}
+
+.sectionLabel {
+    padding: 0.5rem 1rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--text-gray);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    background: #F9FAFB;
+}
+
+.countryItem {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background: none;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.countryItem:hover {
+    background: #F3F4F6;
+}
+
+.countryItem.selected {
+    background: #F0FDF4;
+}
+
+.countryName {
+    flex: 1;
+    font-size: 0.9375rem;
+    color: var(--text-charcoal);
+}
+
+.divider {
+    height: 1px;
+    background: #E5E7EB;
+    margin: 0.5rem 0;
+}
+
+.phoneInput {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    font-size: 1rem;
+    color: var(--text-charcoal);
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.phoneInput:focus {
+    border-color: var(--primary-emerald);
+}
+
+.phoneInput::placeholder {
+    color: #9CA3AF;
+}

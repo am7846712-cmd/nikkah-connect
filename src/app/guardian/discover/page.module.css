@@ -1,0 +1,46 @@
+.container {
+    padding: 1rem;
+    min-height: 100%;
+}
+
+.header {
+    margin-bottom: 1.5rem;
+    padding-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.header h1 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #111827;
+    margin-bottom: 0.25rem;
+}
+
+.header p {
+    color: #6B7280;
+    font-size: 0.9rem;
+}
+
+.filterBtn {
+    background: white;
+    border: 1px solid #E5E7EB;
+    border-radius: 8px;
+    padding: 8px;
+    color: #374151;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    flex-shrink: 0;
+}
+
+.filterBtn:active {
+    background: #F3F4F6;
+}
+
+.feed {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding-bottom: 1rem;
+}

@@ -1,0 +1,402 @@
+.container {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.header {
+    display: none;
+}
+
+.wardSelector {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    padding-bottom: 0.5rem;
+    scrollbar-width: none;
+}
+
+.wardSelector::-webkit-scrollbar {
+    display: none;
+}
+
+.wardItem {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.625rem 1rem;
+    background: white;
+    border: 1px solid #F3F4F6;
+    border-radius: 30px;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.activeWardItem {
+    background: #EFF6FF;
+    border-color: #BFDBFE;
+}
+
+.wardAvatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.wardAvatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.wardItem span {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #374151;
+}
+
+.addWardBtn {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.625rem 1rem;
+    background: white;
+    border: 1px dashed #D1D5DB;
+    border-radius: 30px;
+    white-space: nowrap;
+}
+
+.addIcon {
+    width: 32px;
+    height: 32px;
+    background: #F3F4F6;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #9CA3AF;
+}
+
+.addWardBtn span {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #9CA3AF;
+}
+
+.activeWardCard {
+    background: linear-gradient(135deg, #4F46E5 0%, #3B82F6 100%);
+    border-radius: 24px;
+    padding: 1.5rem;
+    color: white;
+    box-shadow: 0 10px 25px -5px rgba(59, 130, 246, 0.4);
+    position: relative;
+}
+
+.statusBadge {
+    position: absolute;
+    top: 1.25rem;
+    right: 1.25rem;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 8px;
+    z-index: 10;
+}
+
+.statusActive {
+    background: rgba(220, 252, 231, 0.2);
+    color: #DCFCE7;
+    backdrop-filter: blur(4px);
+}
+
+.statusInactive {
+    background: rgba(243, 244, 246, 0.2);
+    color: #F3F4F6;
+    backdrop-filter: blur(4px);
+}
+
+.cardLabel {
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    opacity: 0.7;
+    margin-bottom: 2px;
+}
+
+.wardProfile {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.profileAvatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.profileAvatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profileInfo h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.statsGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.statBox {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 1rem;
+    border-radius: 16px;
+}
+
+.statBox p {
+    font-size: 0.625rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    margin-bottom: 4px;
+    opacity: 0.8;
+}
+
+.statBox h3 {
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.emptyState {
+    text-align: center;
+    padding: 2rem;
+    color: #6B7280;
+    font-size: 0.875rem;
+}
+
+.sectionHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.sectionHeader h2 {
+    font-size: 1.125rem;
+    font-weight: 800;
+    color: #111827;
+}
+
+.seeAll {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #3B82F6;
+    background: none;
+    border: none;
+}
+
+.approvalList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.approvalItem {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: white;
+    border-radius: 16px;
+    border: 1px solid #F3F4F6;
+}
+
+.avatarInitial {
+    width: 40px;
+    height: 40px;
+    background: #EFF6FF;
+    color: #3B82F6;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1.125rem;
+}
+
+.approvalInfo {
+    flex: 1;
+}
+
+.approvalInfo h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 2px;
+}
+
+.approvalMeta {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.profession {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #64748B;
+}
+
+.location {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #4F46E5;
+}
+
+.chevron {
+    color: #D1D5DB;
+}
+
+.controlCard {
+    background: white;
+    border-radius: 24px;
+    padding: 1.5rem;
+    border: 1px solid #F3F4F6;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.controlHeader {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.lockIcon {
+    width: 44px;
+    height: 44px;
+    background: #FFFBEB;
+    color: #D97706;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.controlHeader h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #111827;
+}
+
+.controlHeader p {
+    font-size: 0.8125rem;
+    color: #6B7280;
+}
+
+.toggleRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.toggleRow span {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: #374151;
+}
+
+.toggleRowLarge {
+    align-items: flex-start;
+}
+
+.toggleLabelGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.toggleLabelGroup span {
+    font-size: 0.9375rem;
+    font-weight: 700;
+    color: #111827;
+}
+
+.toggleSubtext {
+    font-size: 0.75rem;
+    color: #9CA3AF;
+    margin: 0;
+    max-width: 220px;
+    line-height: 1.4;
+}
+
+/* Switch Styles */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #E2E8F0;
+    transition: .4s;
+    border-radius: 24px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked+.slider {
+    background-color: #3B82F6;
+}
+
+input:checked+.slider:before {
+    transform: translateX(20px);
+}
+
+.disabledSwitch {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.disabledSwitch .slider {
+    cursor: not-allowed;
+}
+
+input.purpleInput:checked+.purpleSlider {
+    background-color: #4F46E5;
+}
